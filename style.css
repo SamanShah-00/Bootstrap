@@ -1,0 +1,157 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body{
+    font-family: "Poppins", sans-serif;
+}
+/* HEADER */
+.header-sticky {
+  position: sticky;
+  top: 0;
+  z-index: 1020;
+  background: #fff;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+.dropdown-toggle::after {
+  display: none !important;
+}
+
+.dropdown-menu {
+  transform: translateY(1.5rem);
+}
+  .slicknav_menu {
+    background: #4c4c4c; 
+    padding: 3px !important;
+    height: 3.6rem;
+  }
+  
+  .slicknav_menu a {
+    float: right;
+    background-color: #222;
+    padding: 0.438em 1.625em;
+    border-radius: 4px;
+  }
+  .slicknav_hidden a{
+    background: #4c4c4c;
+    border-radius: 0;
+    font-size: 1rem;
+}
+.slicknav_menutxt {
+  float: left;
+  color: #fff;
+  font-weight: 700;
+  text-shadow: 0 1px 3px;
+  line-height: 1.88em;
+}
+
+.slicknav_icon {
+  color: #fff;
+  float: left;
+  width: 1.125rem;
+  height: 0.875em;
+  margin: 0.188em 0 0 0.438em;
+}
+
+.slicknav_icon-bar {
+  background-color: #fff;
+  margin-top: 0.188em;
+  float: left;
+  width: 1.4rem;
+  height: 0.16rem;
+  margin: 0.188em 0 0 0.438em;
+}
+/* SLIDER AREA */
+.slider-area {
+  background-image: url(https://preview.colorlib.com/theme/consultingbiz/assets/img/hero/h1_hero.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center center;
+}
+
+/* CATEGORIES AREA */
+.service-box {
+  background: #fff;
+  text-align: center;
+  padding: 40px 20px;
+  transition: all 0.4s ease-in-out;
+}
+
+.service-box i {
+  font-size: 65px;
+  color: #ff4a57;
+  margin-bottom: 3.2rem;
+  transition: all 0.4s ease;
+}
+
+.service-box h5 {
+  font-weight: 700;
+  font-size: 1.8rem;
+  margin-bottom: 15px;
+  color: #0a0a23;
+}
+
+.service-box p {
+  font-size: 1.2rem;
+  color: #6c757d;
+}
+
+/* Hover Effect */
+.service-box:hover {
+  background: #ff4a57;
+  color: #fff;
+
+}
+
+.service-box:hover i,
+.service-box:hover h5,
+.service-box:hover p {
+  color: #fff;
+}
+
+/* SECTION-ABOUT */
+.section-about {
+  background-image: url(imgs/section_bg02.jpg);
+  background-position: center center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  min-height:100vh;
+}
+
+/* TESTIMONIALS */
+.testimonials {
+  background-image: url(https://preview.colorlib.com/theme/consultingbiz/assets/img/gallery/section_bg04.jpg.webp);
+  background-position: center center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  min-height: 70vh;
+}
+
+/* team members */
+.team-img {
+  transition: transform 0.5s ease;
+}
+
+.team-img:hover {
+  transform: scale(1.1);
+}
+
+/* FOOTER */
+.footer {
+  background-image: url(https://preview.colorlib.com/theme/consultingbiz/assets/img/gallery/footer_bg.jpg.webp);
+  background-position: center center;
+  background-repeat: no-repeat;
+  background-size: cover;
+
+}
+.footer a:hover,
+.footer a:active,
+.footer a i:hover,
+.footer a i:active{
+color: #fff !important;
+}
+/* HELPER SETTING */
+.margin-bottom{
+    margin-bottom: 10rem;
+}

@@ -1,0 +1,55 @@
+@media (max-width:1200px) {
+  .categories-area h5{
+    font-size: 1.4rem !important;
+  } 
+  .categories-area p{
+    font-size: 1rem !important;
+  }
+}
+@media (min-width: 992px) {
+  .dropdown:hover .dropdown-menu {
+    display: block;
+  }
+}
+@media (max-width:881px) {
+    .slider-area h1{
+        font-size: 3.2rem !important;
+    }
+    .margin-bottom-md{
+        margin-bottom: 9.9rem !important;
+    }
+}
+@media (max-width:640px) {
+    .slider-area h1{
+        font-size: 2.4rem !important;
+    }
+    .slider-area p{
+        font-size: 0.8rem !important;
+    }
+    .margin-bottom{
+        margin-bottom: 2rem !important;
+    }
+}
+@media (max-width:401px) {
+    .slider-area span,
+    .categories-area span,
+    .section-about span,
+    .service-area span,
+    .team-area span,
+    .blog-area span{
+        font-size: 0.6rem !important;
+    }
+    .slider-area h1{
+        font-size: 1.4rem !important;
+    }
+    .categories-area h2,
+    .section-about h2,
+    .service-area h2,
+    .team-area h2,
+    .blog-area h2{
+        font-size: 1.4rem !important;
+    }
+    .service-area p{
+        font-size: 0.6rem !important;
+    }
+}

@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="query.css">
+    <!-- GOOGLE FONTS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+    <!-- Latest compiled and minified CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Latest compiled JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Font Awesome CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+
+<body class="bg-light">
+    <!-- HEADER -->
+    <header> 
+        <!-- HEADER TOP -->
+                <div class="header-top d-none d-lg-block bg-dark p-1">
+                    <div class="container">
+                        <div class="col-xl-12">
+                            <div class="d-flex justify-content-between align-items-center pt-3">
+                                <div class="header-info-left">
+                                    <ul class="list-unstyled d-flex column-gap-5 text-light text-uppercase">
+                                        <li><i class="far fa-clock text-danger"></i> &nbsp; Mon - SAT: 6.00 am - 10.00
+                                            pm</li>
+                                        <li>Sun: Closed</li>
+                                    </ul>
+                                </div>
+
+                                <div class="header-info-right">
+                                    <ul class="list-unstyled d-flex column-gap-4">
+                                        <li><a href="#" class="text-light" title="Facebook"><i class="fab fa-facebook-f"
+                                                    aria-hidden="true"></i></a>
+                                        </li>
+                                        <li><a href="#" class="text-light"><i class="fab fa-twitter"></i></a></li>
+                                        <li><a href="#" class="text-light"><i class="fab fa-linkedin-in"></i></a></li>
+                                        <li> <a href="#" class="text-light"><i class="fab fa-google-plus-g"></i></a>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- HEADER BOTTOM -->
+                <div class="header-bottom header-sticky p-3">
+                    <div class="container">
+                        <div class="row align-items-center">
+                            <!-- Logo -->
+                            <div class="col-xl-2 col-lg-2">
+                                <div class="logo">
+                                    <a href="index.html"><img
+                                            src="https://preview.colorlib.com/theme/consultingbiz/assets/img/logo/logo.png"
+                                            alt="consultingbizlogo"></a>
+                                </div>
+                            </div>
+                            <div class="col-xl-10 col-lg-10">
+                                <div class="menu-wrapper d-flex align-items-center justify-content-end">
+                                    <!-- Main-menu -->
+                                    <div class="main-menu d-none d-lg-block">
+                                        <nav class="navbar">
+                                            <ul id="navigation" class="nav">
+                                                <li class="nav-item"><a class="nav-link text-dark"
+                                                        href="index.html">Home</a></li>
+                                                <li class="nav-item"><a class="nav-link text-dark" class="nav-link"
+                                                        href="about.html">About</a></li>
+                                                <li class="nav-item"><a class="nav-link text-dark"
+                                                        href="services.html">Services</a></li>
+                                            
+                                                <li class="nav-item dropdown"><a
+                                                        class="nav-link text-dark dropdown-toggle"
+                                                        data-bs-toggle="dropdown" href="">Blog</a>
+
+                                                    <ul class="dropdown-menu bg-dark">
+                                                        <li><a class="dropdown-item text-white"
+                                                                href="blog.html">Blog</a></li>
+                                                        <li><a class="dropdown-item text-white"
+                                                                href="blog_details.html">Blog
+                                                                Details</a></li>
+                                                        <li><a class="dropdown-item text-white"
+                                                                href="element.html">Element</a>
+                                                        </li>
+                                                    </ul>
+                                    
+                                                <li class="nav-item"><a class="nav-link text-dark"
+                                                        href="contact.html">Contact</a>
+                                                </li>
+                                            </ul>
+                                        </nav>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Mobile Menu -->
+                            <div class="col-12 position-relative w-100" id="col-12">
+                                <div class="mobile_menu d-block d-lg-none p-2 position-absolute w-100 end-0 ">
+                                    <div class="slicknav_menu fs-6">
+                                        <a href="#" class="nav-link text-light m-1" class="slicknav_btn slicknav_collapsed" style="outline: none;">
+                                            <span class="slicknav_menutxt">MENU</span><span class="slicknav_icon"><span
+                                                    class="slicknav_icon-bar"></span><span
+                                                    class="slicknav_icon-bar"></span><span
+                                                    class="slicknav_icon-bar"></span></span></a>
+
+                                        <ul class="list-unstyled slicknav_hidden" style="display:none ;">
+                                            <li class="d-block"><a class="nav-link text-light w-100 d-block" href="index.html">Home</a></li>
+                                            <li><a class="nav-link text-light w-100" href="about.html">About</a></li>
+                                            <li><a class="nav-link text-light w-100" href="services.html">Services</a></li>
+                                            <li class="slicknav_collapsed slicknav_parent">
+                                                    <a class="nav-link text-light w-100" href="blog.html"
+                                                        tabindex="-1">Blog</a>
+                                                    <span class="slicknav_arrow fs-6 text-white">+</span>
+                                                <ul class="list-unstyled submenu slicknav_hidden" style="display:none;">
+                                                    <li><a class="nav-link text-light w-100" href="blog.html">Blog</a></li>
+                                                    <li><a class="nav-link text-light w-100" href="blog_details.html">Blog Details</a></li>
+                                                    <li><a class="nav-link text-light w-100" href="elements.html">Element</a></li>
+                                                </ul>
+                                            </li>
+                                            <li><a class="nav-link text-light w-100" href="contact.html">Contact</a></li>
+                                        </ul>
+
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+    </header>
+
+
+<!-- MAIN -->
+    <main>
+
+        <!-- SLIDER AREA START -->
+        <div class="slider-area p-2 p-md-5 position-relative margin-bottom">
+            <!-- left arrow -->
+            <button
+                class="btn d-none d-md-block btn-outline-dark  p-md-2 p-lg-4 position-absolute top-50 start-0 translate-middle-y ms-2">
+                <i class="fa-solid fa-arrow-left fs-5"></i>
+            </button>
+            <!-- right arrow -->
+            <button
+                class="btn d-none d-md-block btn-outline-dark p-2 p-lg-4 position-absolute top-50 end-0 translate-middle-y me-2">
+                <i class="fa-solid fa-arrow-right fs-5"></i>
+            </button>
+
+            <div class="container">
+                <div class="row mt-5">
+                    <div class="col-xl-8 col-lg-7 col-md-10 col-sm-10 p-3 p-md-4 p-lg-5">
+                     
+                        <span
+                            class="text-danger text-uppercase fw-semibold fs-5">&mdash;&mdash;&mdash;&nbsp;&nbsp;&nbsp;&nbsp;Committed
+                            to
+                            success</span>
+                        <h1 class="display-1 fw-bold mb-2 mb-md-5 p-2">We help to grow your business</h1>
+                        <p class="fs-5 mb-5">Mollit anim laborum.Dvcuis aute serunt
+                            iruxvfg dhjkolohr indd re voluptate<br> velit esscillumlore eu quife
+                            nrulla parihatur.</p>
+                        <!-- Hero-btn -->
+                        <div class="btn btn-danger">
+                            <a href="industries.html" class="btn hero-btn text-light d-block d-md-none">Our
+                                Services</a>
+                            <a href="industries.html" class="btn hero-btn text-light fs-5 text-uppercase px-lg-3 d-none d-md-block">Our
+                                Services</a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+        <!-- CATEGORIES AREA -->
+        <section class="categories-area margin-bottom">
+            <div class="container">
+                <span
+                    class="fs-5 fw-semibold text-danger text-uppercase">&mdash;&mdash;&mdash;&nbsp;&nbsp;&nbsp;&nbsp;Our
+                    top services</span>
+                <h2 class="display-4 fw-bold mb-5 text-capitalize">Our best services</h2>
+
+                <div class="row g-4">
+                    <div class="col-lg-4 col-md-6">
+                        <div class="p-2 bg-white">
+                            <div class="service-box">
+                                <i class="fa-solid fa-chart-line"></i>
+                                <h5>Strategy Planning</h5>
+                                <p>There are many variations of passages of Lorem Ipsum available but the new
+                                    majority
+                                    have
+                                    suffered.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6">
+                        <div class="p-2 bg-white">
+                            <div class="service-box">
+                                <i class="fa-solid fa-chart-pie"></i>
+                                <h5>Insurance Service</h5>
+                                <p>There are many variations of passages of Lorem Ipsum available but the new
+                                    majority
+                                    have
+                                    suffered.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6">
+                        <div class="p-2 bg-white">
+                            <div class="service-box">
+                                <i class="fa-solid fa-handshake"></i>
+                                <h5>Audit & Evaluation</h5>
+                                <p>There are many variations of passages of Lorem Ipsum available but the new
+                                    majority
+                                    have
+                                    suffered.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- ABOUT AREA -->
+        <section class="section-about d-flex align-items-center p-5 margin-bottom">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-6 col mb-4 mb-lg-0">
+                        <img class="img-fluid" src="imgs/about.png.webp" alt="">
+                    </div>
+                    <div class="col-lg-6 text-white">
+                        <span class="fs-5 fw-semibold text-light text-uppercase d-block mb-3 fs-5">&mdash;&mdash;&mdash;&nbsp;&nbsp;&nbsp;&nbsp;Our
+                            top services</span>
+                        <h2 class="display-4 fw-bold mb-4 text-capitalize">Our best services</h2>
+                        <p class="fs-4 mb-4">Mollit anim laborum duis adseu dolor iuyn voluptcate velit ess cillum
+                            dolore egru lofrre dsu quality mollit anim laborumuis au dolor in voluptate velit cillu.
+                        </p>
+                        <p class="fs-6 text-light mb-4">Mollit anim laborum.Dvcuis aute serunt iruxvfg dhjkolohr
+                            indd
+                            re voluptate velit
+                            esscillumlore eu quife nrulla parihatur. Excghcepteur sfwsignjnt occa cupidatat non aute
+                            iruxvfg dhjinulpadeserunt moll.</p>
+                        <a class="text-white btn btn-danger text-uppercase py-2 px-4 fs-6 fs-md-5" href="#">More
+                            about
+                            us</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- SERVICE AREA -->
+        <section class="service-area margin-bottom">
+            <div class="container">
+                <span
+                    class="fw-semibold text-danger text-uppercase d-block mb-3 fs-5">&mdash;&mdash;&mdash;&nbsp;&nbsp;&nbsp;&nbsp;Our
+                    portfolios of case</span>
+                <h2 class="display-4 fw-bold mb-5 text-capitalize">Featured case study</h2>
+                <div class="row d-flex g-5 mb-5">
+                    <div class="row d-flex g-5 ">
+                        <div class="col-lg-6 col-md-6 col-12 mb-5 mb-lg-0 position-relative">
+                            <img class="img-fluid w-100" src="imgs/services1.png.webp" alt="">
+                            <div class="bg-white w-75 p-4 position-absolute mb-5" style="top:85%;">
+                                <span class="text-danger">&mdash;&mdash;&mdash;&nbsp;&nbsp;&nbsp;&nbsp;Strategy
+                                    planing</span>
+                                <p class="fs-6 fs-md-5 m-0">Within the construction industry as their overdraft</p>
+                            </div>
+                        </div>
+                        <div class="col-lg-6 col-md-6 col-12 mb-4 mb-lg-0 position-relative">
+                            <img class="img-fluid w-100" src="imgs/services2.png.webp" alt="">
+                            <div class="bg-white w-75 p-4 position-absolute" style="top:85%;">
+                                <span class="text-danger">&mdash;&mdash;&mdash;&nbsp;&nbsp;&nbsp;&nbsp;Strategy
+                                    planing</span>
+                                <p class="fs-6 fs-md-5 m-0">Within the construction industry as their overdraft</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row d-flex g-5 mb-5">
+                        <div class="col-lg-6 col-md-6 col-12 mb-5 mb-lg-0 position-relative">
+                            <img class="img-fluid w-100" src="imgs/services3.png.webp" alt="">
+                            <div class="bg-white w-75 p-4 position-absolute" style="top:85%;">
+                                <span class="text-danger">&mdash;&mdash;&mdash;&nbsp;&nbsp;&nbsp;&nbsp;Strategy
+                                    planing</span>
+                                <p class="fs-6 fs-md-5 m-0">Within the construction industry as their overdraft</p>
+                            </div>
+                        </div>
+                        <div class="col-lg-6 col-md-6 col-12 mb-4 mb-lg-0 position-relative">
+                            <img class="img-fluid w-100" src="imgs/services4.png.webp" alt="">
+                            <div class="bg-white w-75 p-4 position-absolute" style="top:85%;">
+                                <span class="text-danger">&mdash;&mdash;&mdash;&nbsp;&nbsp;&nbsp;&nbsp;Strategy
+                                    planing</span>
+                                <p class="fs-6 fs-md-5 m-0">Within the construction industry as their overdraft</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- TESTIMONIALS -->
+        <section class="testimonials py-2 pt-5 p-lg-5 ">
+            <div class="container text-center">
+                <svg class="mb-5" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+                    width="67px" height="49px">
+                    <path fill-rule="evenodd" fill="rgb(240, 78, 60)"
+                        d="M57.053,48.209 L42.790,48.209 L52.299,29.242 L38.036,29.242 L38.036,0.790 L66.562,0.790 L66.562,29.242 L57.053,48.209 ZM4.755,48.209 L14.263,29.242 L0.000,29.242 L0.000,0.790 L28.527,0.790 L28.527,29.242 L19.018,48.209 L4.755,48.209 Z">
+                    </path>
+                </svg>
+                <p class="fs-4 text-light">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ea eum
+                    asperiores fugit voluptatibus cumque. Ut commodi, id ipsa error quasi libero fugiat, quidem
+                    culpa
+                    corrupti molestias voluptatum voluptatibus cum ipsa Lorem ipsum dolor sit amet consectetur
+                    adipisicing elit. Non vero itaque, exercitationem est dolorum dicta autem mol</p>
+                <div class="d-flex gap-3 justify-content-center align-items-center mb-5">
+                    <img class="mb-5" src="imgs/Homepage_testi.png.webp" alt="">
+                    <div class="mb-5">
+                        <p class="fs-2 fw-semibold text-danger mb-1">Jessya Inn</p>
+                        <blockquote class="fs-6 text-secondary">Chif photographer</blockquote>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- COUNT DOWN -->
+        <div class="container margin-bottom" style="margin-top: -60px;">
+            <div class="row gap-5 justify-content-center">
+                <div class="col-lg-3 bg-white p-2 border border-secondary border-1"
+                    style="height: 200px; width: 240px; ">
+                    <div class="d-flex flex-column align-items-center justify-content-center" style="height: 100%;">
+                        <h3 class="display-3 fw-normal">8705</h3>
+                        <p class="fs-5 text-secondary">Projects Completed</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 bg-white p-2 border border-secondary border-1 text-white"
+                    style="height: 200px; width: 240px;">
+                    <div class="d-flex flex-column align-items-center justify-content-center bg-danger"
+                        style="height: 100%;">
+                        <h3 class="display-3 fw-normal">8705</h3>
+                        <p class="fs-5">Projects Completed</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 bg-white p-2 border border-secondary border-1"
+                    style="height: 200px; width: 240px;">
+                    <div class="d-flex flex-column align-items-center justify-content-center" style="height: 100%;">
+                        <h3 class="display-3 fw-normal">8705</h3>
+                        <p class="fs-5 text-secondary">Projects Completed</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 bg-white p-2 border border-secondary border-1"
+                    style="height: 200px; width: 240px;">
+                    <div class="d-flex flex-column align-items-center justify-content-center" style="height: 100%;">
+                        <h3 class="display-3 fw-normal">8705</h3>
+                        <p class="fs-5 text-secondary">Projects Completed</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- TEAM AREA -->
+        <section class="team-area p-2 p-lg-5 margin-bottom">
+            <div class="container">
+                <span
+                    class="fs-5 fw-semibold text-danger text-uppercase">&mdash;&mdash;&mdash;&nbsp;&nbsp;&nbsp;&nbsp;Our
+                    profesional members</span>
+                <h2 class="display-4 fw-bold mb-3 mb-md-5 text-capitalize">Our team members</h2>
+                <div class="row">
+                    <div class="col-lg-4 col-md-4 p-4">
+                        <div class="overflow-hidden">
+                            <img class="w-100 team-img" src="imgs/team1.png.webp" alt="">
+                        </div>
+                        <div class="bg-white p-2 text-center">
+                            <p class="fs-2 fw-semibold m-0">Ethan Welch</p>
+                            <span class="text-danger">&mdash;&mdash;&nbsp;&nbsp;&nbsp;UX Designer</span>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-4 p-4">
+                        <div class="overflow-hidden">
+                            <img class="w-100 team-img" src="imgs/team2.png.webp" alt="">
+                        </div>
+                        <div class="bg-white p-2 text-center">
+                            <p class="fs-2 fw-semibold m-0">Ethan Welch</p>
+                            <span class="text-danger">&mdash;&mdash;&nbsp;&nbsp;&nbsp;UX Designer</span>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-4 p-4">
+                        <div class="overflow-hidden">
+                            <img class="w-100 team-img" src="imgs/team3.png.webp" alt="">
+                        </div>
+
+                        <div class="bg-white p-2 text-center">
+                            <p class="fs-2 fw-semibold m-0">Ethan Welch</p>
+                            <span class="text-danger">&mdash;&mdash;&nbsp;&nbsp;&nbsp;UX Designer</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- WANT TO WORK AREA -->
+        <section class="bg-danger py-3 py-lg-5 margin-bottom">
+            <div class="container pt-5">
+                <div class="row d-flex align-items-center">
+                    <div class="col-lg-9 col-md-8">
+                        <h2
+                            class="display-5 text-white fw-semibold mb-3 mb-md-4 text-capitalize text-center text-sm-center text-md-start">
+                            Are you Searching <br>
+                            For a First-Class Consultant?</h2>
+                    </div>
+                    <div class="col-lg-3 col-md-4 text-center"><a href="#"
+                            class="btn btn-dark fs-5 text-uppercase p-3 px-4">More
+                            about us</a></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- BLOG AREA -->
+        <section class="blog-area margin-bottom">
+            <div class="container">
+                <span
+                    class="fs-5 fw-semibold text-danger text-uppercase">&mdash;&mdash;&mdash;&nbsp;&nbsp;&nbsp;&nbsp;Recent
+                    news of us</span>
+                <h2 class="display-4 fw-bold mb-5 text-capitalize">Our recent blogs</h2>
+                <div class="row d-flex g-5" >
+                    <div class="col-lg-6 col-md-6">
+                        <div class="position-relative overflow-hidden">
+                            <!-- <div class="overflow-hidden"> -->
+                            <img class="w-100 team-img" src="imgs/home_blog1.png.webp" alt="">
+                            <!-- </div> -->
+                            <ul class="list-unstyled">
+                                <li class=" position-absolute bottom-0 w-75 bg-light p-4">By Admin - October 27,
+                                    2020
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="p-4 bg-white">
+                            <h6 class="display-6 fw-bold mb-4">16 Easy Ideas to Use in Everyday</h6>
+                            <p class="fs-5 text-secondary mb-4">Amet, consectetur adipiscing elit, sed do eiusmod
+                                tempor
+                                incididunt ut labore et dolore magnua Quis ipsum suspendisse ultrices gra.</p>
+                            <a class="btn text-danger" href="#">&mdash;&mdash;&mdash;&nbsp;&nbsp;&nbsp;&nbsp;Read
+                                more</a>
+                        </div>
+                    </div>
+                    <div class="col-lg-6 col-md-6">
+                        <div class="position-relative overflow-hidden">
+                            <img class="w-100 team-img" src="imgs/home_blog2.png.webp" alt="">
+                            <ul class="list-unstyled">
+                                <li class="position-absolute bottom-0 w-75 bg-light p-4">By Admin - October 27, 2020
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="p-4 bg-white">
+                            <h6 class="display-6 fw-bold mb-4">16 Easy Ideas to Use in Everyday</h6>
+                            <p class="fs-5 text-secondary mb-4">Amet, consectetur adipiscing elit, sed do eiusmod
+                                tempor
+                                incididunt ut labore et dolore magnua Quis ipsum suspendisse ultrices gra.</p>
+                            <a class="btn text-danger" href="#">&mdash;&mdash;&mdash;&nbsp;&nbsp;&nbsp;&nbsp;Read
+                                more</a>
+                        </div>
+                    </div>
+                </div>
+        </section>
+
+
+        <!-- BRAND AREA -->
+        <div class="margin-bottom"> 
+            <div class="container">
+                <div class="row g-4 justify-content-center align-items-center opacity-75"> 
+
+                    <div class="col-6 col-md-4 col-lg-2 d-flex justify-content-center">
+                        <img class="img-fluid" src="imgs/brand1.png.webp" alt=""> 
+                    </div>
+
+                    <div class="col-6 col-md-4 col-lg-2 d-flex justify-content-center">
+                        <img class="img-fluid" src="imgs/brand2.png.webp" alt=""> 
+                    </div>
+
+                    <div class="col-6 col-md-4 col-lg-2 d-flex justify-content-center">
+                        <img class="img-fluid" src="imgs/brand3.png.webp" alt="">
+                    </div>
+
+                    <div class="col-6 col-md-4 col-lg-2 d-flex justify-content-center">
+                        <img class="img-fluid" src="imgs/brand4.png.webp" alt="">
+                    </div>
+
+                    <div class="col-6 col-md-4 col-lg-2 d-flex justify-content-center">
+                        <img class="img-fluid" src="imgs/brand5.png.webp" alt="">
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="bg-dark text-white p-2 p-sm-5 footer">
+        <div class="container">
+            <div class="row gy-5">
+                <!-- COLUMN 1 -->
+                <div class="col-lg-4 col-md-4 col-sm-8">
+                    <a class="footer-logo d-inline-block" href="#"><img class="mb-4" src="imgs/logo2_footer.png.webp"
+                            alt=""></a>
+                    <p class="text-secondary">Receive updates and latest news direct from Simply enter.</p>
+                    <h4 class="fs-2 fw-semibold text-danger"><span class="text-white">+564</span> 7885 3222</h4>
+                    <p class="text-secondary">youremail@gmail.com</p>
+                </div>
+                <!-- COLUMN 2 -->
+                <div class="col-lg-2 col-md-4 col-sm-6">
+                    <h4 class="mb-4">Location</h4>
+                    <ul class="list-unstyled d-flex flex-column gap-3">
+                        <li><a class="text-decoration-none text-secondary" href="#">Advanced</a></li>
+                        <li><a class="text-decoration-none text-secondary" href="#">Management</a></li>
+                        <li><a class="text-decoration-none text-secondary" href="#">Corporate</a></li>
+                        <li><a class="text-decoration-none text-secondary" href="#">Customer</a></li>
+                        <li><a class="text-decoration-none text-secondary" href="#">Information</a></li>
+                    </ul>
+                </div>
+                <!-- COLUMN 3 -->
+                <div class="col-lg-2 col-md-4 col-sm-6">
+                    <h4 class="mb-4">Explore</h4>
+                    <ul class="list-unstyled d-flex flex-column gap-3">
+                        <li><a class="text-decoration-none text-secondary" href="#">Cookies</a></li>
+                        <li><a class="text-decoration-none text-secondary" href="#">About</a></li>
+                        <li><a class="text-decoration-none text-secondary" href="#">Privacy policy</a></li>
+                        <li><a class="text-decoration-none text-secondary" href="#">Properties</a></li>
+                        <li><a class="text-decoration-none text-secondary" href="#">Lisence</a></li>
+                    </ul>
+                </div>
+                <!-- COLUMN 4 -->
+                <div class="col-lg-4 col-md-6 col-sm-8">
+                    <h4 class="mb-4">Subscribe</h4>
+                    <p class="text-secondary">Subscribe now to get daily updates</p>
+                    <div class="input-group">
+                        <input class="p-2 fs-6 form-control rounded-0 bg-secondary" type="email"
+                            placeholder="Email Address">
+                        <button class="btn btn-dark text-white text-uppercase rounded-0" type="button">Sign
+                            Up</button>
+                    </div>
+                </div>
+            </div>
+            <!-- DIVIDER -->
+            <hr class="bg-secondary mt-5">
+            <!-- FOOTER BOTTOM -->
+            <div class="row gy-3 d-flex align-items-center justify-content-between text-center text-lg-start">
+                <div class="col-lg-8">
+                    <p class="mb-0">Copyright ©2025 All rights reserved | This template is made with <i
+                            class="fa fa-heart text-danger" aria-hidden="true"></i> by Colorlib</p>
+                </div>
+                <div class="col-lg-4">
+                    <div class="footer-social f-right d-flex justify-content-center justify-content-lg-end gap-4">
+                        <a href="#"><i class="fab fa-twitter text-secondary"></i></a>
+                        <a href="#"><i class="fab fa-facebook-f text-secondary"></i></a>
+                        <a href="#"><i class="fas fa-globe text-secondary"></i></a>
+                        <a href="#"><i class="fab fa-instagram text-secondary"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+
+</html>
